@@ -1,0 +1,28 @@
+{
+  "name": "theme-smart",
+  "displayName": "%displayName%",
+  "description": "%description%",
+  "version": "10.0.0",
+  "publisher": "smart-ide",
+  "license": "Apache-2.0",
+  "engines": {
+    "vscode": "*"
+  },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "id": "Smart Dark",
+        "label": "%smartDarkLabel%",
+        "uiTheme": "vs-dark",
+        "path": "./themes/smart-dark.json"
+      },
+      {
+        "id": "Smart Light",
+        "label": "%smartLightLabel%",
+        "uiTheme": "vs",
+        "path": "./themes/smart-light.json"
+      }
+    ]
+  }
+}

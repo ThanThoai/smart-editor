@@ -1,0 +1,11 @@
+# Upstream files Smart IDE touches, one line per `SMART:` marker: "<file> | <marker text>".
+# scripts/smart/check-hooks.sh compares this list with the tree. Keep it short: every line is a
+# potential conflict on the monthly rebase. product.json and build/lib/i18n.resources.json cannot
+# carry comments; check-hooks.sh validates them separately.
+.gitignore | smartd bundle produced by scripts/smart/bundle-smartd.sh
+build/gulpfile.vscode.ts | bundle smartd (built by scripts/smart/bundle-smartd.sh) as <appRoot>/resources/smartd
+eslint.config.js | Smart IDE sources carry their own license header (Apache-2.0)
+src/vs/code/electron-utility/sharedProcess/sharedProcessMain.ts | smartd bridge channel
+src/vs/code/electron-utility/sharedProcess/sharedProcessMain.ts | smartd bridge service
+src/vs/code/electron-utility/sharedProcess/sharedProcessMain.ts | smartd bridge service
+src/vs/workbench/workbench.desktop.main.ts | Smart IDE workbench contribution (areas, rail, session terminals, review)
